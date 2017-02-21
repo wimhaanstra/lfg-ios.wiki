@@ -97,7 +97,7 @@ This will return the field configuration for the specified game.
 | group | The name of the group this field belongs to, same as the *parent* FieldGroup |
 | icon | For some fields and icon is defined, these are mostly fields with the `datatype` boolean |
 | options | If the field is op datatype **option**, this will be populated with options the user can choose from |
-| datatype | The datatype for the field, see **Datatypes** |
+| datatype | The datatype for the field, see [Datatypes](https://github.com/depl0y/lfg-ios/wiki/Datatypes) |
 | min | The minimum value for the field, **only used when datatype = number** |
 | max | The maximum value for the field, **only used when datatype = number** |
 | sortorder | Fields are displayed in a specific order, defined by this field |
