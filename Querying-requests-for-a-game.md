@@ -1,5 +1,5 @@
 ## Request info
-URL: `https://lfg.pub/api/v2/requests/<permalink>/query`
+URL: `https://lfg.pub/api/v2/requests/<permalink>/query`  
 Method: POST
 
 The `<permalink>` in the URL should be replaced with a permalink of a game fetched with the query above.
