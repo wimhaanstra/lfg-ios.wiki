@@ -1,0 +1,1 @@
+The iOS client relies heavily on the websocket connection to show the requests made, in realtime.
