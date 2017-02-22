@@ -4,6 +4,7 @@ Currently the fields in LFG Pub support the following datatypes, not all of them
 |----------|-------------|------------------|
 | number | A number within a specified range. This is always an Integer | Integer |
 | boolean | A boolean, displayed as a checkbox | `true` or `false` |
+| option | A defined list of options, the user can choose from | The `id` of the option |
 | string | A single line text | String |
 | text | A multi line text | String |
 | url | A link to an internet page | String |
