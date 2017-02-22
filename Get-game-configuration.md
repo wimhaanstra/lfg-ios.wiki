@@ -3,7 +3,7 @@
 |-----|-------------------------------------|
 | URL | https://lfg.pub/api/v2/activity/[permalink] |
 | Method | GET |
-| Notes | The `[permalink]` in the URL should be replaced with a permalink of a game fetched with the query above. |
+| Notes | The `[permalink]` in the URL should be replaced with a permalink of a game fetched with [Fetch games list](https://github.com/depl0y/lfg-ios/wiki/Fetch-games-list) |
 
 ## Results
 This will return the field configuration for the specified game.
