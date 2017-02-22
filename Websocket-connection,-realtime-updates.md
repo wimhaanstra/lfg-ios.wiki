@@ -11,10 +11,7 @@ LFG Pub hosts so called *channels* for each game. The channel is named after the
 ```
 {
   "command": "subscribe",
-  "identifier": "{
-                    \"channel\":\"RequestChannel\",
-                    \"activity\":\"<permalink>\"
-                 }"
+  "identifier": "{ \"channel\":\"RequestChannel\", \"activity\":\"<permalink>\" }"
 }
 ```
 
