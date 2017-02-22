@@ -1,8 +1,10 @@
 ## Request info
-URL: `https://lfg.pub/api/v2/requests/<permalink>/query`  
-Method: POST
+| Details | |
+|-----|-------------------------------------|
+| URL | https://lfg.pub/api/v2/activity/[permalink] |
+| Method | GET |
+| Notes | The `[permalink]` in the URL should be replaced with a permalink of a game fetched with [Fetch games list](https://github.com/depl0y/lfg-ios/wiki/Fetch-games-list) |
 
-The `<permalink>` in the URL should be replaced with a permalink of a game fetched with the query above.
 ## Parameters
 If you don't supply any parameters, the query will return page 1, with 10 results. But you probably want to query a bit more specific.
 
