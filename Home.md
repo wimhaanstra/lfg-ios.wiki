@@ -4,3 +4,4 @@ API Request description
 * [Get game configuration](https://github.com/depl0y/lfg-ios/wiki/Get-game-configuration)
 * [Querying requests for game](https://github.com/depl0y/lfg-ios/wiki/Querying-requests-for-a-game)
 * [Datatypes](https://github.com/depl0y/lfg-ios/wiki/Datatypes)
+* [Websocket connection, realtime updates](https://github.com/depl0y/lfg-ios/wiki/Websocket-connection,-realtime-updates)
