@@ -1,13 +1,13 @@
 Currently the fields in LFG Pub support the following datatypes, not all of them are used at the moment.
 
-| Datatype | Description |
-|----------|-------------|
-| number | A number within a specified range. This is always an Integer |
-| boolean | A boolean, displayed as a checkbox |
-| string | A single line text |
-| text | A multi line text |
-| url | A link to an internet page |
-| image | A link to an image hosted somewhere |
-| datetime | A datetime object |
-| date | A date object |
-| location | A location object, containing a `latitude' and `longitude' property |
+| Datatype | Description | Value in request |
+|----------|-------------|------------------|
+| number | A number within a specified range. This is always an Integer | Integer |
+| boolean | A boolean, displayed as a checkbox | `true` or `false` |
+| string | A single line text | String |
+| text | A multi line text | String |
+| url | A link to an internet page | String |
+| image | A link to an image hosted somewhere | String |
+| datetime | A datetime object | JSON formatted date |
+| date | A date object | JSON formatted date |
+| location | A location object, containing a `latitude' and `longitude' property | coming later |
