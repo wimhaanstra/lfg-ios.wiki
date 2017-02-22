@@ -1,6 +1,8 @@
 ## Request info
-URL: `https://lfg.pub/api/v2/activities`  
-Method: `GET`
+| Details | |
+|-----|-------------------------------------|
+| URL | https://lfg.pub/api/v2/activities |
+| Method | GET |
 
 ## Results
 The results include all the languages supported by LFG Pub and all `activities` currently publicly available.
